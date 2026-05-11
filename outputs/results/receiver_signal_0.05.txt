@@ -1,0 +1,3 @@
+Peak index: 90
+Measured arrival time: 0.009183673469387754
+Arrival error: 0.0033527696793002907
